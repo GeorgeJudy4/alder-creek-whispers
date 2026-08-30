@@ -1,7 +1,9 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { useEffect, useState } from "react";
-import bookCover from "@/assets/book-cover.png";
-import forestMist from "@/assets/forest-mist.jpg";
+import coverAsset from "@/assets/storyteller-cover.png.asset.json";
+
+const bookCover = coverAsset.url;
+const forestMist = coverAsset.url;
 import authorPhoto from "@/assets/author.jpg";
 
 const AMAZON_URL = "https://www.amazon.com/s?k=The+Storyteller+from+Alder+Creek";
