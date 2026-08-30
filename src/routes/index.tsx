@@ -7,7 +7,7 @@ const forestMist = coverAsset.url;
 import authorPhotoAsset from "@/assets/author.jpg.asset.json";
 const authorPhoto = authorPhotoAsset.url;
 
-const AMAZON_URL = "https://www.amazon.com/s?k=The+Storyteller+from+Alder+Creek";
+const AMAZON_URL = "https://www.amazon.com/Storyteller-Alder-Creek-His-story/dp/B0HG3FDBCC/ref=sr_1_1?crid=189JKA695J8GP&dib=eyJ2IjoiMSJ9.I80HgP_1OUJ6a9EdELBSSA.qfwF-Pbww0hIH7c58isoNJk2vKTD6FG2aneVi3vvw9E&dib_tag=se&keywords=the+storyteller+from+alder+creek&qid=1788097301&sprefix=the+story+teller+form+al%2Caps%2C153&sr=8-1";
 
 export const Route = createFileRoute("/")({
   head: () => ({
