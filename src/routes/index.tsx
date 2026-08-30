@@ -4,7 +4,8 @@ import coverAsset from "@/assets/storyteller-cover.png.asset.json";
 
 const bookCover = coverAsset.url;
 const forestMist = coverAsset.url;
-import authorPhoto from "@/assets/author.jpg";
+import authorPhotoAsset from "@/assets/author.jpg.asset.json";
+const authorPhoto = authorPhotoAsset.url;
 
 const AMAZON_URL = "https://www.amazon.com/s?k=The+Storyteller+from+Alder+Creek";
 
