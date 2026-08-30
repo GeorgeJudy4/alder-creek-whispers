@@ -212,7 +212,7 @@ function Excerpt() {
       <div className="mx-auto max-w-3xl px-5 text-center md:px-8">
         <p className="eyebrow">Excerpt</p>
         <h2 className="mt-4 font-display text-3xl text-foreground md:text-4xl">
-          The Beinning of the story
+          The beginning of the story
         </h2>
         <div className="rule-gold mx-auto my-8 max-w-xs" />
         <p className="text-left text-base leading-loose text-muted-foreground md:text-lg">
@@ -257,7 +257,7 @@ function Author() {
           <div>
             <p className="eyebrow">About the Author</p>
             <h2 className="mt-4 font-display text-3xl text-foreground md:text-[2.6rem]">
-              Meet Robert Patrick Strickler
+              Robert Patrick Strickler
             </h2>
             <div className="rule-gold my-8 max-w-sm" />
             <div className="space-y-5 text-base leading-relaxed text-muted-foreground md:text-lg">
@@ -274,7 +274,7 @@ function Author() {
               <p>
                 Later serving as Director of Communications at UW–Madison and founding a
                 tech-communications firm, he now lives in a quiet small town in Wisconsin with his
-                wife, Joyce.
+                wife Joyce.
               </p>
             </div>
           </div>
@@ -299,7 +299,7 @@ function CtaBanner() {
       <div className="veil absolute inset-0 -z-10" />
       <div className="mx-auto max-w-3xl px-5 text-center md:px-8">
         <h2 className="font-display text-3xl leading-tight text-foreground md:text-5xl">
-          Step Into the Village of <span className="text-gradient-gold">Alder Creek.</span>
+          Step into the story...
         </h2>
         <p className="mx-auto mt-6 max-w-xl text-base leading-relaxed text-muted-foreground md:text-lg">
           Uncover the mystery crafted by a master journalist. Get your copy delivered straight to
