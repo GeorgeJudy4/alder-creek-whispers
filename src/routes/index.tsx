@@ -245,7 +245,7 @@ function Author() {
               <div className="absolute -inset-3 rounded-lg border border-primary/30" />
               <img
                 src={authorPhoto}
-                alt="Robert Patrick Strickler, author, wearing his cap and glasses"
+                alt="Robert Patrick Strickler holding a fish on a lake pier"
                 width={1024}
                 height={1024}
                 loading="lazy"
