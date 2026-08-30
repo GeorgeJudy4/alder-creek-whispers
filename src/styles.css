@@ -52,14 +52,13 @@
 :root {
   --radius: 0.375rem;
 
-  /* #11221B */
-  --forest: oklch(0.246 0.032 158);
-  --forest-deep: oklch(0.185 0.026 158);
-  /* #1C1F22 */
-  --slate-card: oklch(0.256 0.006 240);
-  /* #D4AF37 / #F3E5AB */
-  --gold: oklch(0.762 0.128 86.5);
-  --gold-light: oklch(0.918 0.075 96);
+  /* Cover-matched deep woodland greens */
+  --forest: oklch(0.222 0.034 148);
+  --forest-deep: oklch(0.155 0.026 150);
+  --slate-card: oklch(0.238 0.024 152);
+  /* Sunlit moss highlight from the cover foliage */
+  --gold: oklch(0.795 0.132 128);
+  --gold-light: oklch(0.935 0.062 122);
 
   --background: var(--forest);
   --foreground: oklch(0.972 0.003 106);
@@ -68,24 +67,24 @@
   --popover: var(--slate-card);
   --popover-foreground: oklch(0.972 0.003 106);
   --primary: var(--gold);
-  --primary-foreground: oklch(0.185 0.026 158);
-  --secondary: oklch(0.32 0.02 158);
+  --primary-foreground: oklch(0.155 0.026 150);
+  --secondary: oklch(0.305 0.026 150);
   --secondary-foreground: oklch(0.972 0.003 106);
-  --muted: oklch(0.32 0.02 158);
+  --muted: oklch(0.305 0.026 150);
   --muted-foreground: oklch(0.755 0.012 106);
   --accent: var(--gold-light);
-  --accent-foreground: oklch(0.185 0.026 158);
+  --accent-foreground: oklch(0.155 0.026 150);
   --destructive: oklch(0.577 0.245 27.325);
   --destructive-foreground: oklch(0.984 0.003 247.858);
   --border: oklch(1 0 0 / 12%);
   --input: oklch(1 0 0 / 15%);
   --ring: var(--gold);
 
-  --gradient-gold: linear-gradient(135deg, var(--gold-light), var(--gold) 55%, oklch(0.66 0.116 80));
+  --gradient-gold: linear-gradient(135deg, var(--gold-light), var(--gold) 55%, oklch(0.66 0.11 132));
   --gradient-veil: linear-gradient(
     to bottom,
-    oklch(0.185 0.026 158 / 0.35),
-    oklch(0.185 0.026 158 / 0.85) 55%,
+    oklch(0.155 0.026 150 / 0.35),
+    oklch(0.155 0.026 150 / 0.85) 55%,
     var(--forest)
   );
 }
