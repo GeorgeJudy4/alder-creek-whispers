@@ -4,7 +4,8 @@ import coverAsset from "@/assets/storyteller-cover.png.asset.json";
 
 const bookCover = coverAsset.url;
 const forestMist = coverAsset.url;
-import authorPhoto from "@/assets/author.jpg";
+import authorPhotoAsset from "@/assets/author.jpg.asset.json";
+const authorPhoto = authorPhotoAsset.url;
 
 const AMAZON_URL = "https://www.amazon.com/s?k=The+Storyteller+from+Alder+Creek";
 
@@ -244,7 +245,7 @@ function Author() {
               <div className="absolute -inset-3 rounded-lg border border-primary/30" />
               <img
                 src={authorPhoto}
-                alt="Robert Patrick Strickler, author, wearing his cap and glasses"
+                alt="Robert Patrick Strickler holding a fish on a lake pier"
                 width={1024}
                 height={1024}
                 loading="lazy"
