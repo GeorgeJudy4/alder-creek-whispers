@@ -162,7 +162,7 @@ function Hook() {
       <div className="mx-auto max-w-7xl px-5 md:px-8">
         <div className="grid gap-14 lg:grid-cols-[1fr_0.9fr] lg:gap-20">
           <div>
-            <p className="eyebrow">{"\n"}</p>
+            
             <h2 className="mt-4 font-display text-3xl text-foreground md:text-[2.6rem]">
               "A story buried in time…"
             </h2>
