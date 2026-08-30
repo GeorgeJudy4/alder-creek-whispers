@@ -209,16 +209,15 @@ function Excerpt() {
       <div className="mx-auto max-w-3xl px-5 text-center md:px-8">
         <p className="eyebrow">Excerpt</p>
         <h2 className="mt-4 font-display text-3xl text-foreground md:text-4xl">
-          The First Cold Morning
+          The Beinning of the story
         </h2>
         <div className="rule-gold mx-auto my-8 max-w-xs" />
         <p className="text-left text-base leading-loose text-muted-foreground md:text-lg">
-          The river never gave anything back. That was the first thing the old men at the tavern told
-          me, and they told it the way men tell a thing they have decided not to think about again.
-          Alder Creek was a village of four streets and one long silence, and the silence had a date
-          on it — a spring morning in a farmhouse at the end of a gravel road, where a young woman
-          had been left for the cold to find. Thirty years on, the file had thinned to almost
-          nothing. But a story does not thin. It waits for someone to come asking.
+          Up the mountain valley the road goes, and the boy goes with it, going higher and higher and
+          higher up the valley, first out of the light of the open valley and then up into the dark
+          closeness of the forest and then higher again and finally breaking out into the light. It is
+          like being alive and dying and coming back to life again, but he is just a little boy, and he
+          has not yet begun to think about dying. 
         </p>
         <a
           href={AMAZON_URL}
