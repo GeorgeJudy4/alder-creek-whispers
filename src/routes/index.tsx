@@ -1,24 +1,368 @@
 import { createFileRoute } from "@tanstack/react-router";
+import { useEffect, useState } from "react";
+import bookCover from "@/assets/book-cover.png";
+import forestMist from "@/assets/forest-mist.jpg";
+import authorPhoto from "@/assets/author.jpg";
 
-// No head() here: the home route inherits title/description/og/twitter from
-// __root.tsx, and ships no og:image so serve-time hosting can inject the
-// project's social preview (explicit og:image or latest screenshot).
+const AMAZON_URL = "https://www.amazon.com/s?k=The+Storyteller+from+Alder+Creek";
+
 export const Route = createFileRoute("/")({
+  head: () => ({
+    meta: [
+      { title: "The Storyteller from Alder Creek | Robert Patrick Strickler" },
+      {
+        name: "description",
+        content:
+          "A gripping novel inspired by a true, unsolved Michigan murder, penned by former investigative reporter Robert Patrick Strickler. Available on Amazon.",
+      },
+      {
+        property: "og:title",
+        content: "The Storyteller from Alder Creek | Robert Patrick Strickler",
+      },
+      {
+        property: "og:description",
+        content:
+          "A forgotten crime. A cold river. A truth whispered from the past. The new novel from veteran journalist Robert Patrick Strickler.",
+      },
+      { property: "og:type", content: "book" },
+      { name: "twitter:card", content: "summary_large_image" },
+    ],
+  }),
   component: Index,
 });
 
-// IMPORTANT: Replace this placeholder. See ./README.md for routing conventions.
+const NAV = [
+  { label: "The Book", href: "#the-book" },
+  { label: "About the Author", href: "#author" },
+  { label: "Excerpt", href: "#excerpt" },
+  { label: "Contact", href: "#contact" },
+];
+
+function Header() {
+  const [scrolled, setScrolled] = useState(false);
+  useEffect(() => {
+    const onScroll = () => setScrolled(window.scrollY > 24);
+    onScroll();
+    window.addEventListener("scroll", onScroll, { passive: true });
+    return () => window.removeEventListener("scroll", onScroll);
+  }, []);
+
+  return (
+    <header
+      className={`fixed inset-x-0 top-0 z-50 transition-all duration-500 ${
+        scrolled ? "bg-background/90 backdrop-blur-md border-b border-border" : "bg-transparent"
+      }`}
+    >
+      <div className="mx-auto flex max-w-7xl items-center justify-between gap-6 px-5 py-4 md:px-8">
+        <a
+          href="#top"
+          className="font-display text-[0.78rem] leading-tight tracking-[0.28em] text-foreground md:text-sm"
+        >
+          ROBERT PATRICK
+          <span className="block text-gradient-gold">STRICKLER</span>
+        </a>
+
+        <nav className="hidden items-center gap-8 lg:flex">
+          {NAV.map((item) => (
+            <a
+              key={item.href}
+              href={item.href}
+              className="text-xs uppercase tracking-[0.18em] text-muted-foreground transition-colors hover:text-accent"
+            >
+              {item.label}
+            </a>
+          ))}
+        </nav>
+
+        <a
+          href={AMAZON_URL}
+          target="_blank"
+          rel="noopener noreferrer"
+          className="btn-gold px-4 py-2.5 text-[0.65rem] md:px-6 md:text-xs"
+        >
+          Buy on Amazon
+        </a>
+      </div>
+    </header>
+  );
+}
+
+function Hero() {
+  return (
+    <section id="top" className="relative isolate overflow-hidden pt-32 pb-20 md:pt-40 md:pb-28">
+      <img
+        src={forestMist}
+        alt="Mist rising off a dark river in a dense Michigan pine forest"
+        width={1920}
+        height={1280}
+        className="absolute inset-0 -z-20 h-full w-full object-cover opacity-70"
+      />
+      <div className="veil absolute inset-0 -z-10" />
+
+      <div className="mx-auto grid max-w-7xl items-center gap-14 px-5 md:px-8 lg:grid-cols-[1.05fr_0.95fr]">
+        <div className="fade-up">
+          <span className="eyebrow inline-flex items-center gap-2 rounded-full border border-border px-4 py-1.5">
+            <span className="h-1.5 w-1.5 rounded-full bg-primary" />
+            New Release
+          </span>
+
+          <h1 className="mt-7 font-display text-4xl leading-[1.12] text-foreground sm:text-5xl lg:text-[3.9rem]">
+            A Forgotten Crime.
+            <br />
+            A Cold River.
+            <br />
+            <span className="text-gradient-gold">A Truth Whispered from the Past.</span>
+          </h1>
+
+          <div className="rule-gold my-8 max-w-sm" />
+
+          <p className="max-w-xl text-base leading-relaxed text-muted-foreground md:text-lg">
+            <span className="font-display tracking-[0.12em] text-foreground">
+              THE STORYTELLER FROM ALDER CREEK
+            </span>{" "}
+            — a gripping novel inspired by a true, unsolved mystery, penned by former investigative
+            reporter Robert Patrick Strickler.
+          </p>
+
+          <div className="mt-10 flex flex-col items-start gap-4">
+            <a
+              href={AMAZON_URL}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="btn-gold px-8 py-4 text-sm"
+            >
+              🛒 Available Now on Amazon
+            </a>
+            <p className="text-xs tracking-[0.14em] text-muted-foreground uppercase">
+              Available in Hardcover, Paperback, and Kindle
+            </p>
+          </div>
+        </div>
+
+        <div className="fade-up flex justify-center lg:justify-end">
+          <img
+            src={bookCover}
+            alt="Hardcover edition of The Storyteller from Alder Creek by Robert Patrick Strickler"
+            width={1024}
+            height={1280}
+            className="shadow-book w-[76%] max-w-md sm:w-[62%] lg:w-full"
+          />
+        </div>
+      </div>
+    </section>
+  );
+}
+
+function Hook() {
+  return (
+    <section id="the-book" className="relative border-y border-border bg-card/40 py-20 md:py-28">
+      <div className="mx-auto max-w-7xl px-5 md:px-8">
+        <div className="grid gap-14 lg:grid-cols-[1fr_0.9fr] lg:gap-20">
+          <div>
+            <p className="eyebrow">The Hook</p>
+            <h2 className="mt-4 font-display text-3xl text-foreground md:text-[2.6rem]">
+              "A story buried in time…"
+            </h2>
+            <blockquote className="mt-8 border-l-2 border-primary/60 pl-6 text-lg leading-relaxed text-muted-foreground italic md:text-xl">
+              "Long ago when I was starting out on my life as a newspaper reporter I had heard a
+              story about an unsolved brutal murder of a young woman in her home outside the village
+              of Alder Creek…"
+            </blockquote>
+          </div>
+
+          <div>
+            <p className="eyebrow">📖 Synopsis Highlights</p>
+            <ul className="mt-6 space-y-4">
+              {[
+                {
+                  title: "Inspired by True Events",
+                  body: "Born from an unsolved murder case encountered during the author's early years as a newspaper reporter.",
+                },
+                {
+                  title: "Masterful Atmosphere",
+                  body: "Set against the quiet rivers and dense woods of Michigan.",
+                },
+                {
+                  title: "Fiction Blended with Journalism",
+                  body: "Crafted with the sharp eye of a veteran news reporter and features editor.",
+                },
+              ].map((item) => (
+                <li
+                  key={item.title}
+                  className="rounded-lg border border-border bg-card p-6 transition-colors hover:border-primary/40"
+                >
+                  <h3 className="font-display text-lg text-accent">{item.title}</h3>
+                  <p className="mt-2 text-sm leading-relaxed text-muted-foreground">{item.body}</p>
+                </li>
+              ))}
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+  );
+}
+
+function Excerpt() {
+  return (
+    <section id="excerpt" className="py-20 md:py-28">
+      <div className="mx-auto max-w-3xl px-5 text-center md:px-8">
+        <p className="eyebrow">Excerpt</p>
+        <h2 className="mt-4 font-display text-3xl text-foreground md:text-4xl">
+          The First Cold Morning
+        </h2>
+        <div className="rule-gold mx-auto my-8 max-w-xs" />
+        <p className="text-left text-base leading-loose text-muted-foreground md:text-lg">
+          The river never gave anything back. That was the first thing the old men at the tavern told
+          me, and they told it the way men tell a thing they have decided not to think about again.
+          Alder Creek was a village of four streets and one long silence, and the silence had a date
+          on it — a spring morning in a farmhouse at the end of a gravel road, where a young woman
+          had been left for the cold to find. Thirty years on, the file had thinned to almost
+          nothing. But a story does not thin. It waits for someone to come asking.
+        </p>
+        <a
+          href={AMAZON_URL}
+          target="_blank"
+          rel="noopener noreferrer"
+          className="btn-outline-gold mt-10 px-7 py-3.5 text-xs"
+        >
+          Read the Full Chapter on Amazon
+        </a>
+      </div>
+    </section>
+  );
+}
+
+function Author() {
+  return (
+    <section id="author" className="border-y border-border bg-card/40 py-20 md:py-28">
+      <div className="mx-auto max-w-7xl px-5 md:px-8">
+        <div className="grid items-start gap-12 lg:grid-cols-[0.8fr_1.2fr] lg:gap-20">
+          <div>
+            <div className="relative">
+              <div className="absolute -inset-3 rounded-lg border border-primary/30" />
+              <img
+                src={authorPhoto}
+                alt="Robert Patrick Strickler, author, wearing his cap and glasses"
+                width={1024}
+                height={1024}
+                loading="lazy"
+                className="relative w-full rounded-lg object-cover grayscale"
+              />
+            </div>
+          </div>
+
+          <div>
+            <p className="eyebrow">About the Author</p>
+            <h2 className="mt-4 font-display text-3xl text-foreground md:text-[2.6rem]">
+              Meet Robert Patrick Strickler
+            </h2>
+            <div className="rule-gold my-8 max-w-sm" />
+            <div className="space-y-5 text-base leading-relaxed text-muted-foreground md:text-lg">
+              <p>
+                Robert Patrick Strickler began his long career in communications as a news reporter
+                for the <em>South Bend Tribune</em>, the <em>Kalamazoo Gazette</em>, and the{" "}
+                <em>St. Louis Post Dispatch</em>.
+              </p>
+              <p>
+                He served as a features editor at the <em>Detroit Free Press</em>, a correspondent
+                for <em>Life Magazine</em>, and contributed fishing stories to{" "}
+                <em>Field &amp; Stream</em> and <em>Sports Afield</em>.
+              </p>
+              <p>
+                Later serving as Director of Communications at UW–Madison and founding a
+                tech-communications firm, he now lives in a quiet small town in Wisconsin with his
+                wife, Joyce.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  );
+}
+
+function CtaBanner() {
+  return (
+    <section className="relative isolate overflow-hidden py-24 md:py-32">
+      <img
+        src={forestMist}
+        alt=""
+        aria-hidden="true"
+        width={1920}
+        height={1280}
+        loading="lazy"
+        className="absolute inset-0 -z-20 h-full w-full object-cover opacity-50"
+      />
+      <div className="veil absolute inset-0 -z-10" />
+      <div className="mx-auto max-w-3xl px-5 text-center md:px-8">
+        <h2 className="font-display text-3xl leading-tight text-foreground md:text-5xl">
+          Step Into the Village of <span className="text-gradient-gold">Alder Creek.</span>
+        </h2>
+        <p className="mx-auto mt-6 max-w-xl text-base leading-relaxed text-muted-foreground md:text-lg">
+          Uncover the mystery crafted by a master journalist. Get your copy delivered straight to
+          your Kindle or doorstep.
+        </p>
+        <a
+          href={AMAZON_URL}
+          target="_blank"
+          rel="noopener noreferrer"
+          className="btn-gold mt-10 px-8 py-4 text-sm"
+        >
+          🛍️ Order Your Copy on Amazon Today
+        </a>
+      </div>
+    </section>
+  );
+}
+
+function Footer() {
+  return (
+    <footer id="contact" className="border-t border-border bg-background py-14">
+      <div className="mx-auto max-w-7xl px-5 md:px-8">
+        <div className="flex flex-col items-center gap-8 text-center">
+          <p className="font-display text-sm tracking-[0.3em] text-foreground">
+            ROBERT PATRICK STRICKLER
+          </p>
+
+          <nav className="flex flex-wrap items-center justify-center gap-x-8 gap-y-3">
+            {["Privacy Policy", "Contact", "Press Kit"].map((label) => (
+              <a
+                key={label}
+                href="mailto:hello@robertpatrickstrickler.com"
+                className="text-xs uppercase tracking-[0.18em] text-muted-foreground transition-colors hover:text-accent"
+              >
+                {label}
+              </a>
+            ))}
+          </nav>
+
+          <div className="rule-gold w-full max-w-md" />
+
+          <p className="text-xs leading-relaxed text-muted-foreground">
+            Cover Photograph by Lucy Judy &nbsp;|&nbsp; ISBN: 978193733072
+          </p>
+          <p className="text-xs text-muted-foreground/70">
+            © 2026 Robert Patrick Strickler. All Rights Reserved.
+          </p>
+        </div>
+      </div>
+    </footer>
+  );
+}
+
 function Index() {
   return (
-    <div
-      className="flex min-h-screen items-center justify-center"
-      style={{ backgroundColor: "#fcfbf8" }}
-    >
-      <img
-        data-lovable-blank-page-placeholder="REMOVE_THIS"
-        src="https://cdn.gpteng.co/blank-app-v1.svg"
-        alt="Your app will live here!"
-      />
+    <div className="min-h-screen scroll-smooth bg-background">
+      <Header />
+      <main>
+        <Hero />
+        <Hook />
+        <Excerpt />
+        <Author />
+        <CtaBanner />
+      </main>
+      <Footer />
     </div>
   );
 }
