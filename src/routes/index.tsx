@@ -99,7 +99,7 @@ function Hero() {
         height={1280}
         className="absolute inset-0 -z-20 h-full w-full object-cover opacity-70"
       />
-      <div className="veil absolute inset-0 -z-10" />
+      <div className="absolute inset-0 -z-10 bg-forest" />
 
       <div className="mx-auto grid max-w-7xl items-center gap-14 px-5 md:px-8 lg:grid-cols-[1.05fr_0.95fr]">
         <div className="fade-up">
