@@ -329,7 +329,7 @@ function Footer() {
           </p>
 
           <nav className="flex flex-wrap items-center justify-center gap-x-8 gap-y-3">
-            {["Privacy Policy", "Contact", "Press Kit"].map((label) => (
+            {["\n", "\n", "\n"].map((label) => (
               <a
                 key={label}
                 href="mailto:hello@robertpatrickstrickler.com"
