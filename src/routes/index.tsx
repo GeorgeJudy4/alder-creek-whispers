@@ -122,19 +122,6 @@ function Hero() {
             reporter Robert Patrick Strickler.
           </p>
 
-          <div className="mt-10 flex flex-col items-start gap-4">
-            <a
-              href={AMAZON_URL}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="btn-gold px-8 py-4 text-sm"
-            >
-              🛒 Available Now on Amazon
-            </a>
-            <p className="text-xs tracking-[0.14em] text-muted-foreground uppercase">
-              Available in Hardcover, Paperback, and Kindle
-            </p>
-          </div>
         </div>
 
         <div className="fade-up flex justify-center lg:justify-end">
