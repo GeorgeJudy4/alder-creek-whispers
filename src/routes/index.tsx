@@ -103,10 +103,6 @@ function Hero() {
 
       <div className="mx-auto grid max-w-7xl items-center gap-14 px-5 md:px-8 lg:grid-cols-[1.05fr_0.95fr]">
         <div className="fade-up">
-          <span className="eyebrow inline-flex items-center gap-2 rounded-full border border-border px-4 py-1.5">
-            <span className="h-1.5 w-1.5 rounded-full bg-primary" />
-            New Release
-          </span>
 
           <h1 className="mt-7 font-display text-4xl leading-[1.12] text-foreground sm:text-5xl lg:text-[3.9rem]">
             The Storyteller from Alder Creek
