@@ -360,8 +360,8 @@ function Index() {
       <Header />
       <main>
         <Hero />
-        <Hook />
         <Excerpt />
+        <Hook />
         <Author />
         <CtaBanner />
       </main>
