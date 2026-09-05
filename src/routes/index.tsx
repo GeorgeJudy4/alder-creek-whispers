@@ -114,8 +114,6 @@ function Hero() {
 
           <div className="rule-gold my-8 max-w-sm" />
 
-          <p className="max-w-xl text-base leading-relaxed text-muted-foreground md:text-lg">{"\n"}</p>
-
         </div>
 
         <div className="fade-up flex justify-center lg:justify-end">
@@ -307,17 +305,6 @@ function Footer() {
             </p>
           </div>
 
-          <nav className="flex flex-wrap items-center justify-center gap-x-8 gap-y-3">
-            {["\n", "\n", "\n"].map((label) => (
-              <a
-                key={label}
-                href="mailto:hello@robertpatrickstrickler.com"
-                className="text-xs uppercase tracking-[0.18em] text-muted-foreground transition-colors hover:text-accent"
-              >
-                {label}
-              </a>
-            ))}
-          </nav>
 
           <div className="rule-gold w-full max-w-md" />
 
