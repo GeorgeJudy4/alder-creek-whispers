@@ -322,9 +322,14 @@ function Footer() {
     <footer id="contact" className="border-t border-border bg-background py-14">
       <div className="mx-auto max-w-7xl px-5 md:px-8">
         <div className="flex flex-col items-center gap-8 text-center">
-          <p className="font-display text-sm tracking-[0.3em] text-foreground">
-            ROBERT PATRICK STRICKLER
-          </p>
+          <div>
+            <p className="font-display text-sm tracking-[0.3em] text-foreground">
+              ROBERT PATRICK STRICKLER
+            </p>
+            <p className="mt-2 font-display text-base italic tracking-[0.12em] text-muted-foreground">
+              The Storyteller from Alder Creek
+            </p>
+          </div>
 
           <nav className="flex flex-wrap items-center justify-center gap-x-8 gap-y-3">
             {["\n", "\n", "\n"].map((label) => (
