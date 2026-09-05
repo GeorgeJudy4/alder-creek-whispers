@@ -163,7 +163,7 @@ function Hook() {
         <div className="grid gap-14 lg:grid-cols-[1fr_0.9fr] lg:gap-20">
           <div>
             
-            <h2 className="mt-4 font-display text-3xl text-foreground md:text-[2.6rem]">
+            <h2 className="mt-4 text-center font-display text-7xl leading-none text-accent md:text-9xl">
               “
             </h2>
             <blockquote className="mt-8 border-l-2 border-primary/60 pl-6 text-lg leading-relaxed text-muted-foreground italic md:text-xl">
