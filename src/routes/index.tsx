@@ -114,8 +114,6 @@ function Hero() {
 
           <div className="rule-gold my-8 max-w-sm" />
 
-          <p className="max-w-xl text-base leading-relaxed text-muted-foreground md:text-lg">{"\n"}</p>
-
         </div>
 
         <div className="fade-up flex justify-center lg:justify-end">
