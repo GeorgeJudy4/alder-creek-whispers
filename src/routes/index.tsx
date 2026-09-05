@@ -295,25 +295,23 @@ function CtaBanner() {
         width={1920}
         height={1280}
         loading="lazy"
-        className="absolute inset-0 -z-20 h-full w-full object-cover opacity-50"
+        className="absolute inset-0 -z-20 h-full w-full object-cover opacity-30"
       />
       <div className="veil absolute inset-0 -z-10" />
-      <div className="mx-auto max-w-3xl px-5 text-center md:px-8">
-        <h2 className="font-display text-3xl leading-tight text-foreground md:text-5xl">
-          Step into the story...
-        </h2>
-        <p className="mx-auto mt-6 max-w-xl text-base leading-relaxed text-muted-foreground md:text-lg">
-          Uncover the mystery crafted by a master journalist. Get your copy delivered straight to
-          your Kindle or doorstep.
-        </p>
-        <a
-          href={AMAZON_URL}
-          target="_blank"
-          rel="noopener noreferrer"
-          className="btn-gold mt-10 px-8 py-4 text-sm"
-        >
-          🛍️ Order Your Copy on Amazon Today
-        </a>
+      <div className="mx-auto max-w-md px-5 text-center md:px-8">
+        <div className="rounded-lg border border-gold/60 bg-forest-deep/90 p-10 shadow-2xl md:p-14">
+          <h2 className="font-display text-4xl text-foreground md:text-5xl">
+            Amazon Books
+          </h2>
+          <a
+            href={AMAZON_URL}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="mt-8 inline-flex items-center justify-center rounded-full border border-gold px-9 py-3 text-sm font-semibold uppercase tracking-[0.14em] text-gold transition-colors hover:bg-gold/10"
+          >
+            Order Now
+          </a>
+        </div>
       </div>
     </section>
   );
