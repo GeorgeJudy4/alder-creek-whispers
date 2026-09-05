@@ -220,7 +220,7 @@ function Author() {
                 width={1024}
                 height={1024}
                 loading="lazy"
-                className="relative w-full rounded-lg object-cover grayscale"
+                className="relative w-full rounded-lg object-cover"
               />
             </div>
           </div>
