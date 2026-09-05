@@ -110,11 +110,7 @@ function Hero() {
           </span>
 
           <h1 className="mt-7 font-display text-4xl leading-[1.12] text-foreground sm:text-5xl lg:text-[3.9rem]">
-            A Forgotten Crime.
-            <br />
-             A Big River.
-            <br />
-            <span className="text-gradient-gold">A Truth Whispered from the Past.</span>
+            The Storyteller from Alder Creek
           </h1>
 
           <div className="rule-gold my-8 max-w-sm" />
