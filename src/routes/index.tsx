@@ -38,7 +38,6 @@ const NAV = [
   { label: "The Book", href: "#the-book" },
   { label: "About the Author", href: "#author" },
   { label: "Excerpt", href: "#excerpt" },
-  { label: "Contact", href: "#contact" },
 ];
 
 function Header() {
