@@ -114,13 +114,7 @@ function Hero() {
 
           <div className="rule-gold my-8 max-w-sm" />
 
-          <p className="max-w-xl text-base leading-relaxed text-muted-foreground md:text-lg">
-            <span className="font-display tracking-[0.12em] text-foreground">
-              THE STORYTELLER FROM ALDER CREEK
-            </span>{" "}
-            — a gripping novel inspired by a true, unsolved mystery, penned by former investigative
-            reporter Robert Patrick Strickler.
-          </p>
+          <p className="max-w-xl text-base leading-relaxed text-muted-foreground md:text-lg">{"\n"}</p>
 
         </div>
 
