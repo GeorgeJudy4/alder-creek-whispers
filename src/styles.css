@@ -175,6 +175,15 @@
   color: color-mix(in oklab, var(--gold) 85%, white);
 }
 
+@utility drop-cap {
+  float: left;
+  font-family: var(--font-display);
+  font-size: 3.6em;
+  line-height: 0.8;
+  padding-right: 0.12em;
+  color: var(--gold);
+}
+
 @utility rule-gold {
   height: 1px;
   background: linear-gradient(
