@@ -174,31 +174,32 @@ function Hook() {
           </div>
 
           <div>
-            <p className="eyebrow">📖 Synopsis Highlights</p>
-            <ul className="mt-6 space-y-4">
-              {[
-                {
-                  title: "Inspired by True Events",
-                  body: "Born from an unsolved murder case encountered during the author's early years as a newspaper reporter.",
-                },
-                {
-                  title: "Masterful Atmosphere",
-                  body: "Set against the quiet rivers and dense woods of Michigan.",
-                },
-                {
-                  title: "Fiction Blended with Journalism",
-                  body: "Crafted with the sharp eye of a veteran news reporter and features editor.",
-                },
-              ].map((item) => (
-                <li
-                  key={item.title}
-                  className="rounded-lg border border-border bg-card p-6 transition-colors hover:border-primary/40"
-                >
-                  <h3 className="font-display text-lg text-accent">{item.title}</h3>
-                  <p className="mt-2 text-sm leading-relaxed text-muted-foreground">{item.body}</p>
-                </li>
-              ))}
-            </ul>
+            <p className="eyebrow italic tracking-[0.28em]">THE STORY</p>
+            <h2 className="mt-4 font-display text-3xl leading-tight text-foreground md:text-4xl">
+              A serene life, <em className="italic">interrupted.</em>
+            </h2>
+            <div className="rule-gold my-8 max-w-xs" />
+            <div className="space-y-5 text-base leading-relaxed text-muted-foreground md:text-lg">
+              <p>
+                <span className="drop-cap">F</span>rank Kolski is a nearly 80-year-old man who long
+                ago retired from his career as a Detroit newspaperman and now lives alone in a cabin
+                on Michigan's Pere Marquette River. He spends his days fly-fishing the fabled river
+                for its brown trout, rereading his favorite books, listening to the piano music LPs
+                his father bequeathed to him, and from time to time staring at the two urns on the
+                cabin's bookshelves — the ones that hold the ashes of his wife and their young son.
+              </p>
+              <p>
+                The solitude of Kolski's life is interrupted by an invitation from his younger
+                brother to join him for some trout fishing in the headwaters of Alder Creek, high in
+                a hollow off a valley in the mountains of northern Pennsylvania. Frank accepts — and
+                is drawn into a story about their father that can only be silenced by killing the
+                man who told it.
+              </p>
+              <p>
+                That is what the brothers plan to do. But it doesn't work quite so simply. In the
+                end, Frank Kolski is left to make a choice. It is a decision he could die for.
+              </p>
+            </div>
           </div>
         </div>
       </div>
