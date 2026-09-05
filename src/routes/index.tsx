@@ -164,12 +164,12 @@ function Hook() {
           <div>
             
             <h2 className="mt-4 font-display text-3xl text-foreground md:text-[2.6rem]">
-              {"\"What all of them believed was that a killing was going to happen, although none of them knew who was actually going to die. they each assumed it was going to be someones else-- which is a mistake that people who have never killed anyone are likely to make.\""}
+              “
             </h2>
             <blockquote className="mt-8 border-l-2 border-primary/60 pl-6 text-lg leading-relaxed text-muted-foreground italic md:text-xl">
-              "Long ago when I was starting out on my life as a newspaper reporter I had heard a
-              story about an unsolved brutal murder of a young woman in her home outside the village
-              of Alder Creek…"
+              What all of them believed was that a killing was going to happen, although none of
+              them knew who was actually going to die. they each assumed it was going to be someones
+              else-- which is a mistake that people who have never killed anyone are likely to make.
             </blockquote>
           </div>
 
